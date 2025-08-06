@@ -1,0 +1,71 @@
+# See http://help.github.com/ignore-files/ for more about ignoring files.
+
+# compiled output
+**/dist
+**/tmp
+/out-tsc
+
+# dependencies
+node_modules
+
+# IDEs and editors
+/.idea
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# IDE - VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# misc
+/.sass-cache
+/connect.lock
+/coverage
+/libpeerconnection.log
+npm-debug.log
+yarn-error.log
+testem.log
+/typings
+
+# System Files
+.DS_Store
+Thumbs.db
+.nx
+.env
+.certs
+.angular
+.env
+junit/
+volumes
+
+.downloads
+.nx-container
+.nx/cache
+.nx/workspace-data
+.nx
+*.bak
+.npm
+.pnpm-store
+.eslintcache
+vite.config.*.timestamp*
+vitest.config.*.timestamp*
+
+.DS_Store
+/.build
+/Packages
+xcuserdata
+DerivedData/
+.swiftpm/configuration/registries.json
+.swiftpm/xcode/package.xcworkspace/contents.xcworkspacedata
+.netrc
+
+**/.claude/logs/**
+sessions/**
+**/build/**
